@@ -1,11 +1,11 @@
-import { showAbout } from '../../tools/gameData';
+import { showAbout, aboutToggle } from '../../tools/gameData';
 import ja from '../../assets/ja.webp';
 import email from '../../assets/email.webp';
 import github from '../../assets/github.webp';
 import styles from './About.module.css';
 
 function About() {
-    const { icon, about, contact, copyrights } = styles;
+    const { icon, about, contact, copyrights, close } = styles;
     return <Show when = {showAbout()}>
             <div class = {`column overlay ${about} fontRoboto` }>
                 <img alt = 'author image' src = {ja} class = {styles.img}/>
@@ -16,10 +16,10 @@ function About() {
                 </p>
                 <div class = {`column ${contact}`}>
                     <a href = 'mailto:grcakveljko@gmail.com'><img src = {email} class = {icon}/>grcakveljko@gmail.com</a>
-                    <a href = 'tel: +381642692661'><img src = {github} class = {icon}/>github</a>
+                    <a href = 'https://github.com/veljazlee/15-puzzle-norris-edition' target = '_blank'><img src = {github} class = {icon}/>GitHub repo</a>
                 </div>
                 <span class = {copyrights}>&#169 veljazlee industries</span>
-                
+                <button type = 'bitton' class = {close} aria-label='close about' onClick = {aboutToggle}/>
            </div>
         </Show>
 }
