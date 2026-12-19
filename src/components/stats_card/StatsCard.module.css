@@ -1,0 +1,8 @@
+.statsCard {
+    border-radius: calc(0.08*var(--tileDim));
+    font-size: calc(0.2*var(--tileDim));
+}
+
+.p1 {
+    font-size: calc(0.23*var(--tileDim));
+}

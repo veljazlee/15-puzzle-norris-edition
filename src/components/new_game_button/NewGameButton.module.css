@@ -1,0 +1,5 @@
+.newGameButton {
+    width: 100%;
+    height: calc(var(--tileDim) * 0.6);
+    font-size: calc(0.18*var(--tileDim));
+}

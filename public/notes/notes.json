@@ -1,0 +1,25 @@
+{
+    "notes":[
+        "Click on a tile to move it on a empty field. Line up numbers from 1 to 15. Good luck!",
+        "The 15 puzzle was invented by Noyes Palmer Chapman, a postmaster in Canastota, New York",
+        "The game became a hit in the U.S. in 1880",
+        "The 15 puzzle was one of the first popular puzzles to trigger a nationwide craze across both North America and Europe",
+        "Chess world champion Bobby Fischer was able to solve the 15 puzzle within 25 seconds",
+        "It's all about permutations, even permutations!",
+        "Ernö Rubik was in fact inspired by the 15 puzzle when he designed his famous cube",
+        "The Minus Cube, made in the USSR, is a 3D puzzle with similar operations to the 15 Puzzle",
+        "Every position can be solved within 80 moves",
+        "Sam Loyd offered a $1,000 prize in 1880 for solving the '14-15' puzzle, which is mathematically impossible to solve",
+        "In 1880, some cities briefly banned the game in public places or workplaces because people became obsessed and neglected their duties",
+        "In speed-solving communities, top human solvers routinely finish the 15 puzzle in under 10 seconds",
+        "Some versions replace numbers with a split picture, making edge and corner orientation even trickier",
+        "The 15 puzzle is one of the earliest benchmarks in computer science and artificial intelligence for testing search algorithms like A*",
+        "During the 1880 craze in Europe, the game was known in France as 'Taquin' — meaning 'tease' or 'torment'",
+        "In 1879, mathematicians William Woolsey Johnson and William E. Story proved mathematically why half of all starting positions are impossible to solve",
+        "Even on a smaller 3×3 grid (the 8-puzzle), there are 181,440 solvable configurations — and every single one can be solved in at most 31 moves",
+        "Early versions of the 15 puzzle came with loose wooden blocks in a box, so players could accidentally put them in an unsolvable order before starting",
+        "Mark Twain reportedly played the 15 puzzle during the 1880 craze, along with politicians and members of the British Parliament",
+        "In 1880, factories in the U.S. struggled to keep up with demand, producing thousands of wooden puzzles per day during the peak of 'Gem Puzzle' mania"
+
+        ]
+    }

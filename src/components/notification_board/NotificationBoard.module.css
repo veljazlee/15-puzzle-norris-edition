@@ -1,0 +1,66 @@
+.board {
+    width: 100%;
+    height: calc((var(--unitSize) * 2.4));
+    color: white;
+    font-size: calc(var(--tileDim) * 0.28);
+    position: relative;
+    text-align: center;
+}
+
+.note {
+    background-color: rgba(0, 0, 0, 0.6);
+    width: 100%;
+    height: 100%;
+    padding: 10px;
+    transform-origin: top center;
+    transform: scale(1);
+    transition: transform 2s;
+    visibility: visible;
+}
+
+.joke {
+    position: absolute;
+    background-color: rgba(0, 0, 0, 0.6);
+    width: 100%;
+    height: 100%;
+    padding: 1px 10px 1px 10px;
+    transform: translateY(101%);
+    transition: transform 2s;
+    border: 1px solid white;
+    border-radius: calc(var(--tileDim) * 0.2);
+}
+
+.headLogo {
+    width: 22%;
+}
+
+.record {
+    width: 37%;
+    font-size: calc(0.18*var(--unitSize));
+    border-radius: calc(var(--unitSize) * 0.1);
+    border: 1px solid transparent;
+    padding: 5px;
+    color: rgba(255, 255, 255, 0.6);
+}
+
+
+
+[data-show = 'false'] {
+    transform: scale(0);
+}
+
+[data-showJoke = 'true'] {
+    transform: translateY(0);
+}
+
+[data-hideNote = 'true'] {
+    visibility: hidden;
+}
+
+[data-recordTime = 'true'] div:nth-child(1), [data-recordMoves = 'true'] div:nth-child(3) {
+    animation: var(--glowAnim) 1s ease-in-out infinite alternate;
+    color: white;
+}
+
+
+

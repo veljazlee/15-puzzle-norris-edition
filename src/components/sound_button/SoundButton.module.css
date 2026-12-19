@@ -1,0 +1,7 @@
+.soundButton {
+    background-size: 100% 100%;
+    height: calc(var(--tileDim) * 0.4);
+    width: calc(var(--tileDim) * 0.4);
+    border: none;
+    background-color: transparent;
+}

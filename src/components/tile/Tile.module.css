@@ -1,0 +1,36 @@
+.tileContainer {
+    height: var(--unitSize);
+    width: var(--unitSize);
+   
+    position: absolute;
+    transition: var(--pomerajPlocice); /*dolazi iz varijable iz Board komponente*/
+    -webkit-tap-highlight-color: transparent;
+}
+
+.tile {
+    color: var(--bojaBrojeva);
+    background-color: rgba(250, 9, 9, 0.3);
+    border: 1px solid rgb(180, 178, 178, 0.5);
+    border-radius: calc(var(--unitSize) * 0.1);
+    height: var(--tileDim);
+    width: var(--tileDim);
+    transition: background-color 0.5s;
+    user-select: none;
+    cursor: pointer;
+    font-size: var(--numberSize);
+}
+
+[data-onPosition = 'true'] {
+    background-color: rgba(15, 82, 50, 0.702);
+}
+
+@media (max-width: 767px) {
+    .tile {
+        cursor:auto;
+    }
+}
+
+
+
+
+

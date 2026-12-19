@@ -1,0 +1,24 @@
+.controlPanel {
+    width: 100%;
+    height: calc(var(--unitSize) * 1.15);
+    justify-content: space-between;
+}
+
+[data-container = 'stats'] {
+    height: 100%;
+    justify-content: space-between;
+}
+
+.middle {
+    width: 45%;
+    height: 100%;
+    justify-content: space-between;
+}
+
+.stats {
+    background-color: rgba(128, 128, 128, 0.25);
+    width: calc(1*var(--unitSize));
+    height: calc(0.55*var(--unitSize));
+    color: rgb(240, 138, 43);
+}
+

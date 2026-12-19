@@ -1,0 +1,23 @@
+.board {
+    display: flex;
+    flex-wrap: wrap;
+    height: var(--boardDim);
+    width: var(--boardDim);
+    
+    --bojaBrojeva: white; /* ovo se odnosi na boju brojeva na plocicama*/
+    touch-action: none;
+}
+
+
+
+
+[data-pauseOn = 'true'] {
+    --bojaBrojeva: grey;
+}
+
+[data-newGameStarted = 'true'] {
+    --pomerajPlocice: transform 2s;
+}
+
+
+

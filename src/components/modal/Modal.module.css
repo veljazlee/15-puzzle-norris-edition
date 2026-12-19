@@ -1,0 +1,14 @@
+.modal {
+    background-color: black;
+    border: 1px solid white;
+    border-radius: 5px;
+    padding: 1rem;
+    color: white;
+    font-size: calc(var(--tileDim) * 0.25);
+    width: calc(var(--tileDim)*4);
+    height: calc(var(--tileDim)*2);
+}
+
+.buttons {
+    width: 100%;
+}

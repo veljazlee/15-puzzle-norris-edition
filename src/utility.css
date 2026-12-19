@@ -1,0 +1,51 @@
+.row {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+.column {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+.fontBungee {
+    font-family: "Bungee", sans-serif;
+    font-weight: 400;
+    font-style: normal;  
+}
+
+.fontLemon {
+    font-family: "Lemon", serif;
+    font-weight: 400;
+    font-style: normal
+}
+
+.fontFlower {
+  font-family: "Indie Flower", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.fontRubik {
+    font-family: "Rubik Dirt", system-ui;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.fontRoboto {
+    font-family: "Roboto", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100;
+}
+
+.overlay {
+    position: absolute;
+    inset: 0;
+    background-color: rgba(0,0,0,0.7);
+}

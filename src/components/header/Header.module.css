@@ -1,0 +1,23 @@
+.header {
+    position: sticky;
+    top:0;
+    height: var(--headerHeight);
+    background-color:#21150d;
+    text-shadow: 0 2px 4px rgba(12, 12, 12, 1);
+    z-index: 5;
+  color: #d8be8a;
+  font-weight: 400;
+  font-size: calc(var(--headerHeight) * 0.35);
+  border-bottom: var(--gameContainerBorder) solid #594124;
+  justify-content: space-around;
+}
+
+.aboutBtn {
+    border: 2px solid #594124;;
+    border-radius: calc(var(--unitSize) * 0.1);
+    background-color: transparent;
+    color: inherit;
+    padding: calc(var(--unitSize) * 0.1);
+    font-family: inherit;
+}
+

@@ -1,0 +1,24 @@
+.pageContainer {
+    width: 100%;
+    height: calc(100vh - var(--headerHeight));
+}
+
+.gameContainer {
+    position: relative;
+    justify-content: space-between;
+    background-image: linear-gradient(rgba(12, 12, 12, 0.65), rgba(12, 12, 12, 0.65)),url('./assets/wall.webp');
+    height: calc(var(--unitSize) * 8);
+    width: var(--gameContainerWidth);
+    background-size: 100% 100%;
+    padding: calc(var(--unitSize) * 0.1);
+    padding-bottom: 0;
+    user-select: none;
+    overflow: hidden;
+    box-shadow: 0 24px 60px rgba(0, 0, 0, 0.7), 0 0 0 1px rgba(255, 215, 165, 0.09);
+    border: var(--gameContainerBorder) solid rgba(196, 152, 92, 0.55);
+    border-radius: 10px;
+    margin-top: auto;
+    margin-bottom: auto;
+
+}
+
